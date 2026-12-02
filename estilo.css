@@ -1,0 +1,124 @@
+body {
+    background-color: black;
+}
+main {
+    flex: 1;
+}
+
+.container-banner {
+    position: relative;
+    width: 100%;
+}
+.container-regulamento {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+}
+
+.banner {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+.formulario {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 600px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.5);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.formulario iframe {
+    width: 100%;
+    height: 600px;
+    border: none;
+    display: block;
+}
+
+.caixa-regulamento {
+    background-color: aliceblue;
+    color: #0a2540;
+    width: 90%;
+    max-width: 800px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.3);
+    font-family: Arial, sans-serif;
+    text-align: justify;
+    line-height: 1.6;
+    max-height: 80vh;
+    overflow-y: auto;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+@media(max-width: 768px) {
+    .container-regulamento{
+        min-height: auto;
+    }
+    .caixa-regulamento {
+        position: static;
+        transform: none;
+        margin: 20px auto;
+        max-height: none;
+        overflow-y: visible;
+    }
+}
+
+.caixa-regulamento h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+.caixa-regulamento h2 {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 30px;
+    border-bottom: 2px solid;
+    padding-bottom: 10px;
+}
+.caixa-regulamento h3{
+    margin-top: 25px;
+}
+.caixa-regulamento {
+    font-style: bold;
+}
+.caixa-regulamento ul{
+    padding-left: 20px;
+}
+.caixa-regulamento li {
+    margin-bottom: 8px;
+}
+
+header {
+    text-align: right;
+    padding: 15px;
+}
+a {
+    color: aliceblue;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 16px;
+    padding: 8px;
+    text-decoration: none;
+}
+
+a:hover {
+    color: azure;
+}
+a:visited {
+    color: bisque;
+}
+
+footer {
+    color: aliceblue;
+    text-align: center;
+    padding: 10px;
+}
+
